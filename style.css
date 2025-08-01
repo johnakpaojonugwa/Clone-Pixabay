@@ -1,0 +1,206 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.banner_container {
+    width: 100%;
+    background-image: linear-gradient(rgba(25, 27, 38, .64)), url(./images/bg.webp);
+    background-size: cover;
+    background-position: center;
+    padding: 10px 30px;
+}
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav_list {
+    display: flex;
+    gap: 30px;
+}
+.nav_list li {
+    color: white;
+    list-style: none;
+    padding: 10px 15px;
+    font-size: 14px;
+
+}
+.nav_logo {
+    width: 116.36px;
+    height: 32px;
+}
+.nav_list_4 {
+    background-color: #00ab6b;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.nav_list_4:hover {
+    background-color: #14bc7d;
+    color: white;
+}
+.nav_list_3 {
+    border: 1px solid #ffffff3d;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.nav_list_3:hover {
+    background-color: #ffffff14;
+}
+.banner_content {
+    width: 65%;
+    margin: auto;
+    padding: 100px 0;
+    text-align: center;
+    min-width: 900px;
+}
+.banner_content h2 {
+    font-size: 35px;
+    color: white;
+    margin-bottom: 20px;
+}
+.banner_content_list_1 {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    justify-content: center;
+    color: white;
+    margin-bottom: 20px;
+    overflow-x: auto;
+    min-width: 300px;
+}
+.banner_content_list_1 li {
+    padding: 10px 15px;
+    font-size: 14px;
+}
+.content_explore {
+    background-color: #ffffff;
+    color: black;
+    border-radius: 20px;
+}
+.banner_content_input input {
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 40px;
+    border: none;
+    background-color: #ffffff3d;
+    color: white;
+    outline: none;
+}
+.search_icon {
+    width: 25px;
+    height: 25px;
+}
+.banner_content_input input::placeholder {
+    color: white;
+}
+.banner_content_list_2 {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+    min-width: 300px;
+    overflow-x: auto;
+}
+.banner_content_list_2 li {
+    padding: 5px 10px;
+    height: 32px;
+    align-items: center;
+    font-size: 14px;
+    display: inline-flex;
+    color: white;
+    border-radius: 8px;
+    border: none;
+    text-wrap: nowrap;
+    cursor: pointer;
+    list-style: none;
+    backdrop-filter: blur(20px);
+    background-color: #ffffff3d;
+}
+.banner_bottom {
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    padding-top: 30px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+.banner_bottom_text {
+    text-decoration: underline;
+}
+.section_community {
+    width: 95%;
+    margin: 0 auto;
+    padding: 40px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.section_community h3 {
+    font-size: 16px;
+}
+.section_community_list {
+    list-style: none;
+    background-color: lightgrey;
+    display: flex;
+    padding: 5px;
+    border-radius: 20px;
+    gap: 10px;
+}
+.section_community_list li {
+    padding: 10px 20px;
+    font-size: 14px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.community_editor {
+    background-color: white;
+}
+.section_images { 
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    width: 95%;
+    margin: 0 auto;
+    gap: 20px;
+    background-color: #f2f2f2;  
+}
+
+.column img {
+    width: 100%;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+    .banner_content {
+        width: 100%;
+        min-width: 300px;
+    }
+    .banner_content h2 {
+        display: none;
+    }
+    .section_images {
+        grid-template-columns: repeat(2, auto);
+    }
+    .section_community {
+        flex-direction: column;
+        align-items: center;
+    }
+    .section_community h3 {
+        font-size: 14px;
+        font-weight: 500;
+        margin-bottom: 10px;
+    }
+}
+@media (max-width: 768px) {
+   .section_images {
+    grid-template-columns: repeat(1, auto);
+   }
+}
+@media (min-width: 2000px) {
+    .section_images {
+        width: 70%;
+    }
+}
